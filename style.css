@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* Левая панель */
+.left-panel {
+    width: 250px;
+    background: #1f2937;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.left-panel h3 {
+    margin-top: 0;
+}
+
+.left-panel button,
+.left-panel input {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Основная зона */
+.main-panel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Карточка вопроса */
+.card {
+    width: 700px;
+    height: 500px;
+    background: white;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+#question {
+    margin-bottom: 20px;
+    min-height: 80px;
+}
+
+#options {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-btn {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.option-btn:hover {
+    background: #f1f5f9;
+}
+
+.option-btn.selected {
+    border-color: #2563eb;
+    background: #dbeafe;
+}
+
+.option-btn.correct {
+    border-color: green;
+    background: #dcfce7;
+}
+
+.option-btn.wrong {
+    border-color: red;
+    background: #fee2e2;
+}
+
+.buttons {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+}
+
+button:hover {
+    background: #1e40af;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="app">
+
+    <div class="left-panel">
+        <h3>База вопросов</h3>
+        <input type="file" id="fileInput" accept=".json">
+        <button id="exportBtn">Скачать базу</button>
+    </div>
+
+    <div class="main-panel">
+
+        <div class="card">
+
+            <h2 id="progress"></h2>
+            <h3 id="questions"></h3>
+
+            <div id="options"></div>
+
+            <div class="buttons">
+                <button id="answerBtn">Ответить</button>
+                <button id="nextBtn" style="display:none;">Далее</button>
+            </div>
+
+            <p id="result"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
