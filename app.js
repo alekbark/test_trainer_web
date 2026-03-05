@@ -102,6 +102,10 @@ answerBtn.addEventListener("click", function () {
 
     const correct = selectedQuestions[currentIndex].correct;
 
+    if (selectedAnswer === correct) {
+        score++;
+    }
+
     const buttons = document.querySelectorAll(".option-btn");
 
     buttons.forEach((btn, i) => {
